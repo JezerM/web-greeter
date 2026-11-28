@@ -57,7 +57,7 @@ Makefile.in
 
 # gh-pages
 _book/
-node_modules/
+node_modules
 package-lock.json
 
 # vscode
